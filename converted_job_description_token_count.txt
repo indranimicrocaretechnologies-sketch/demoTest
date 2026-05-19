@@ -1,0 +1,3 @@
+Total extracted-text tokens: 3,077
+Tokenizer: o200k_base
+Scope: Transcribed text from the generated Word document, excluding Word/OOXML markup and not runtime/API usage.
